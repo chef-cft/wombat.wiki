@@ -38,6 +38,6 @@ If no builder is given then `amazon-ebs` will be used.
 
 For Cloud specific instructions please refer to the following:
 
- - [AWS]
- - [Azure]
+ - [[AWS]]
+ - [[Azure]]
  

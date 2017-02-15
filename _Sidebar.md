@@ -4,7 +4,7 @@
 [[Install]]<br>
 <hr>
 [[Usage]]<br>
- - [[AWS]]
+ - [[AWS]]<br>
  - [[Azure]]
 <hr>
 [[Configuration]]
