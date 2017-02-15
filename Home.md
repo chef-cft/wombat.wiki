@@ -1,6 +1,6 @@
 # Introduction
 
-Wombat (wombat-cli) is a Ruby Gem that builds and creates cross demo environments using cloud-specific deployment tools such as AWS CloudFormation and Azure Resource Manager.  The demo environments are comprisd of instances built rom the included packer templates:
+Wombat (wombat-cli) is a Ruby Gem that builds and creates cross demo environments using cloud-specific deployment tools such as AWS CloudFormation and Azure Resource Manager.  The demo environments are comprised of instances built from the included packer templates:
 
  - Chef Server
  - Chef Automate
