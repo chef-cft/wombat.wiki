@@ -5,6 +5,6 @@
 <hr>
 [[Usage]]<br>
  - [[AWS]]<br>
- - [[Azure]]
+ - [[Azure]]<br>
 <hr>
 [[Configuration]]
