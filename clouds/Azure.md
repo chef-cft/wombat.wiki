@@ -101,8 +101,8 @@ The first mode is less destructive as the custom images that where generated dur
 
 During the creation of the template in the deployment phase two ARM templates were created.  The have the naming convention of:
 
- 1. &gt;NAME&lt;.json
- 2. &gt;NAME&lt;.tidy.json
+ 1. &lt;NAME&gt;.json
+ 2. &lt;NAME&gt;.tidy.json
 
 It is file 1 that is used to create the resources for the demo project.  File 2 is used during a clean up operation.  This template just has the name of the SA in it, but it is run in `Complete` mode which means that Azure will just ensure that only that single resource exists and will remove all other resources.
 
