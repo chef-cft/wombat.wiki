@@ -7,7 +7,7 @@ If you are a developer of your prefer to install from RubyGems, we've got you co
 Add `wombat` to your repository's `Gemfile`:
 
 ```ruby
-gem 'wombat-cli
+gem 'wombat-cli'
 ```
 
 If using bundler, make sure to execute `bundle install` after updating the `Gemfile`.  When running Womnbat make sure to prefix the commands, e.g. `bundle exec wombat ...`
