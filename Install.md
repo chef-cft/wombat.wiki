@@ -10,7 +10,7 @@ Add `wombat-cli` to your repository's `Gemfile`:
 gem 'wombat-cli'
 ```
 
-If using bundler, make sure to execute `bundle install` after updating the `Gemfile`.  When running Womnbat make sure to prefix the commands, e.g. `bundle exec wombat ...`
+If using bundler, make sure to execute `bundle install` after updating the `Gemfile`.  When running Wombat make sure to prefix the commands, e.g. `bundle exec wombat ...`
 
 ## Standalone
 
