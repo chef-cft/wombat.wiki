@@ -4,7 +4,7 @@
 
 If you are a developer of your prefer to install from RubyGems, we've got you covered.
 
-Add `wombat` to your repository's `Gemfile`:
+Add `wombat-cli` to your repository's `Gemfile`:
 
 ```ruby
 gem 'wombat-cli'
